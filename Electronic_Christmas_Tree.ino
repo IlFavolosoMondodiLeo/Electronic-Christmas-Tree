@@ -845,8 +845,13 @@ void loop() {
     delay(ms);
 
   }
+  
+  for (int i = 0; i < 10; i++) {
+    up_to_down(50, 1);
+  }
 
-  up_to_down(ms, 1);
-  down_to_up(ms, 1);
+  for (int i = 0; i < 10; i++) {
+    cascade_up_to_down(50, 1);
+  }
 
 }
